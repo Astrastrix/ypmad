@@ -12,22 +12,34 @@
 
 [[main]]
   name = "About MAD"
-  pageRef = "About"
   weight = 10
 
 [[main]]
-  name = "Our Team"
-  pageRef = "Our Team"
-  weight = 20
+  name = "Origin of MAD"
+  parent = "About MAD"
+  pageRef = "Origin"
+  weight = 1
 
 #[[main]]
-#  name = "Supporters"
-#  pageRef = "Supporters"
-#  weight = 25
+#  name = "MAD Stats"
+#  parent = "About MAD"
+#  pageRef = "Stats"
+#  weight = 2
 
 [[main]]
-  name = "Camp Dates"
-  pageRef = "Camp Dates"
+  name = "Our Team"
+  parent = "About MAD"
+  pageRef = "Our Team"
+  weight = 3
+
+#[[main]]
+#  name = "News"
+#  pageRef = "News"
+#  weight = 20
+
+[[main]]
+  name = "Events"
+  pageRef = "Events"
   weight = 30
 
 [[main]]
@@ -35,11 +47,15 @@
   pageRef = "Contact"
   weight = 40
 
+[[main]]
+  name = "Support"
+  pageRef = "Support"
+  weight = 50
+
 #[[main]]
-#  name = "example sub-menu 2"
-#  parent = "Parent"
-#  pageRef = "posts"
-#  weight = 20
+#  name = "Sponsors"
+#  pageRef = "Sponsors"
+#  weight = 60
 
 #[[subnavigation]]
 #  name = "An interesting topic"
@@ -52,28 +68,16 @@
 #  pageRef = "categories/awesome"
 #  weight = 20
 
-#[[main]]
-#  name = "Categories"
-#  pageRef = "categories"
-#  weight = 20
-
-#[[main]]
-#  name = "Tags"
-#  pageRef = "tags"
-#  weight = 30
-
-
 # -- Footer Menu --
 # The footer menu is displayed at the bottom of the page, just before
 # the copyright notice. Configure as per the main menu above.
 
+#[[footer]]
+#  name = "Policy"
+#  pageRef = "Policy"
+#  weight = 10
 
-# [[footer]]
-#   name = "Tags"
-#   pageRef = "tags"
-#   weight = 10
-
-# [[footer]]
-#   name = "Categories"
-#   pageRef = "categories"
-#   weight = 20
+#[[footer]]
+#  name = "Code of Conduct"
+#  pageRef = "Code of Conduct"
+#  weight = 20

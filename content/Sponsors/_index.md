@@ -1,5 +1,5 @@
 ---
-title: "Supporters"
+title: "Sponsors"
 layout: "simple"
 Date: 2026-10-21
 Author: "Daniel Hicks"

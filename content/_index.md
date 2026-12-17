@@ -1,5 +1,5 @@
 ---
-title: "YP MAD"
+title: "Young People Making A Difference | Youth Support & Leadership Queensland"
 date: 2024-04-29
 author: "Daniel Hicks"
 ---

@@ -2,7 +2,7 @@ disabled = false
 locale = "en"
 label = "English"
 weight = 1
-title = "YP-MAD"
+title = "Young People Making A Difference"
 
 [params]
   displayName = "EN"
@@ -22,8 +22,8 @@ title = "YP-MAD"
   headline = "For Young People by Young People"
 #   bio = "A little bit about you"
   links = [
-    { email = "mailto:ypmad@hotmail.com" },
-    { link = "http://linktr.ee/ypmad" },
+#     { email = "mailto:ypmad@hotmail.com" },
+    { linktree = "http://linktr.ee/ypmad" },
 #     { amazon = "https://www.amazon.com/hz/wishlist/ls/wishlist-id" },
 #     { apple = "https://www.apple.com" },
 #     { blogger = "https://username.blogspot.com/" },

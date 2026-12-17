@@ -1,5 +1,5 @@
 ---
-title: "About MAD"
+title: "Origin of MAD"
 date: 2024-04-29
 author: "Daniel Hicks"
 layout: "simple"

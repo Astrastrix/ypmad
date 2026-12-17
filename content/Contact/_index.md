@@ -5,16 +5,33 @@ author: "Daniel Hicks"
 layout: "simple"
 ---
 
-## Please get in touch if you have any questions!
+**Please get in touch if you have any questions!**
 
 Interested in our services? Would like to learn how to support the MAD Program? Get in touch with us via our details below and we'll get back to you as soon as possible!
 
-### Contact Information
+## Contact Information
  
-Ben Lodewikus - Program Coordinator\
+### Director
+**Ben Lodewikus**\
 Phone: 0428 790 047\
 Email: [ypmad@hotmail.com](mailto:ypmad@hotmail.com)
 
 Postal Address:\
-Po Box 4026\
-bundaberg South, QLD 4670
+PO Box 4026\
+Bundaberg South, QLD 4670
+<!--
+### President
+**Brad Thompson**\
+Email: [president@ypmad.org](mailto:president@ypmad.org)
+
+### Program Coordinator
+**Aurora**\
+Email: [coordinator@ypmad.org](mailto:coordinator@ypmad.org)
+
+### Secretary
+**Savannah**\
+Email: [admin@ypmad.org](mailto:admin@ypmad.org)
+
+### Treasurer
+**Teressa**\
+Email: [treasurer@ypmad.org](mailto:treasurer@ypmad.org)-->

@@ -52,6 +52,7 @@ Held during April school holidays.
 - Kepnock State High: 5:30PM
 - Isis District State High: 6:30PM
 ​
+
 *Please note return times may change, we will update parents along the way with ETAs for drop-offs
  
 ### DON'T FORGET TO PACK
